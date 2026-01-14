@@ -1,0 +1,14 @@
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/bin/Debug/net10.0/DiceSimulator
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/bin/Debug/net10.0/DiceSimulator.deps.json
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/bin/Debug/net10.0/DiceSimulator.runtimeconfig.json
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/bin/Debug/net10.0/DiceSimulator.dll
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/bin/Debug/net10.0/DiceSimulator.pdb
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.AssemblyInfoInputs.cache
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.AssemblyInfo.cs
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.csproj.CoreCompileInputs.cache
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.dll
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/refint/DiceSimulator.dll
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.pdb
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/DiceSimulator.genruntimeconfig.cache
+/Users/ethanjones/Desktop/IS413/RiderProjects/ConsoleApp1/DiceSimulator/obj/Debug/net10.0/ref/DiceSimulator.dll
